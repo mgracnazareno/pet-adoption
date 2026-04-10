@@ -1,0 +1,991 @@
+
+/** {*/
+/*    cursor: url('../images/paw.png') 16 16 , auto !important;*/
+/*}*/
+:root {
+    --brand:       #C4622D;  /* Main orange — buttons, accents, logo */
+    --brand-dark:  #9E4A1F;  /* Darker orange — hover states */
+    --brand-light: #FFF0E8;  /* Very light orange — pill backgrounds */
+    --ink:         #1A1208;  /* Near-black — body text, headings */
+    --muted:       #7A6B58;  /* Warm gray — secondary text */
+    --faint:       #F7F3EE;  /* Off-white — card/section backgrounds */
+    --border:      #EDE8DF;  /* Light beige — dividers, card borders */
+
+    /* Status badge colors */
+    --green-bg:    #EAF3DE;
+    --green-text:  #3B6D11;
+    --amber-bg:    #FAEEDA;
+    --amber-text:  #854F0B;
+    --gray-bg:     #F1EFE8;
+    --gray-text:   #5F5E5A;
+}
+body {
+    font-family: "Nunito", sans-serif;
+}
+
+a.navbar-brand{
+    color:  #C4622D;
+    font-size: 30px;
+}
+
+.navbar-brand {
+    font-family: 'Fredoka One', cursive;
+    color: #b76739;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #7A6B58;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #C4622D;
+}
+
+.btn-brand {
+    background-color: #C4622D;
+    color:  #fff;
+    padding: 10px 24px;
+    border-radius: 24px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-brand:hover {
+    background-color: #9E4A1F;
+    color: #fff;
+    transform: translateY(-1px);   /*create a subtle lift effect when hovering the button  */
+}
+
+.navbar-toggler {
+    width: 38px;
+    height: 38px;
+    padding: 4px;
+    border: 1px solid #EDE8DF;
+    border-radius: 10px
+}
+
+.navbar-toggler-icon {
+    width: 22px;
+    height: 22px;
+}
+
+/*BANNER */
+.banner {
+    background-image: url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1600&q=85&auto=format&fit=crop');
+    background-position: center 50%;
+    background-size: cover;
+    min-height: 70vh;
+    background-blend-mode: multiply;
+   background-color: rgba(0,0,0, 40%) ;
+}
+
+.banner-eyebrow {
+    padding: 10px 24px;
+    border: 1px solid #EDE8DF;
+    border-radius: 24px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 18px;
+    display: inline-block;
+}
+
+.banner-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 80px;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.banner-subtitle {
+    max-width: 600px;
+    color: #ffffffBF;
+    font-size: 22px;
+}
+
+/*STATS */
+.stats {
+    background-color: #FFF7F0;
+    border-top: 1px solid #FFD6B0;
+    border-bottom: 1px solid #FFD6B0;
+    position: relative;
+
+}
+
+.stat {
+    background-color: #fff;
+    border-top: 1px solid #FFD6B0;
+    border-radius: 20px;
+    padding: 32px 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(232, 119, 34, 0.15);
+}
+
+.stat h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 48px;
+    color: #E87722;
+    margin-bottom: 8px;
+}
+
+.stat p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #9A6B4B;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/*PETS  CARDS SECTION*/
+.pets-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.pet-card {
+    background: #fff;
+    border: 1px solid #EDE8DF;
+    border-radius: 18px;
+    overflow: hidden;
+    transition:  transform .25s, box-shadow .25s;
+}
+
+
+.section-eyebrow {
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #c6622d;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-family: "Fredoka One", cursive;
+    font-size: 40px;
+    color: #1a1208;
+    margin: 15px 0;
+}
+
+.section-sub {
+    font-size: 18px;
+    color: #7a6b58;
+    max-width: 480px;
+}
+
+.filter-row {
+    gap: 8px;
+    margin-bottom: 36px;
+}
+
+.filter-tab {
+    padding: 6px 15px;
+    border-radius: 25px;
+    font-size: 16px;
+
+    background: #f6f3ee;
+    border: none;
+    transition: 1s ease-in;
+}
+
+.filter-tab:hover {
+    background: #993c1d;
+    color: #fff0e8;
+}
+
+.pawfind-tabs {
+    border-bottom: 2px solid #ede8df;
+    margin-bottom: 28px;
+    gap: 4px;
+}
+
+.pawfind-tabs .nav-link .active {
+    color: #c4622d;
+    background: #fff0e8;
+    border: #ede8df;
+    border-bottom-color: #fff0e8 !important;
+}
+
+.pawfind-tabs .nav-link svg {
+    width: 15px;
+    height: 15px;
+    stroke: #993c1d;
+    fill: none;
+    /* flex-shrink: 0; */
+}
+
+.pawfind-tabs .nav-link {
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #ede8df;
+    border-radius: 10px 10px 0 0;
+    padding: 9px 20px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition:
+            color 0.15s,
+            background 0.15s;
+}
+
+.nav-link {
+    color: #993c1d;
+}
+
+.nav-link:hover {
+    color: #7a6b58;
+}
+
+.pawfind-tabs .nav-link svg:hover {
+    stroke: #7a6b58;
+    fill: none;
+    /* flex-shrink: 0; */
+}
+
+.pet-img-holder img {
+    /* takes the height of the parent which is the card  */
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.pet-card {
+    border: 1px solid #ede8df;
+    border-radius: 20px;
+    /* clips the image to the card corners  */
+    overflow: hidden;
+    position: relative;
+    background: #fff;
+    transition:
+            transform 0.25s,
+            box-shadow 0.25s;
+}
+
+.pet-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.pet-img-holder {
+    /* but the img has no fixed height reference  */
+    /* width: 100%; */
+    height: 300px;
+    overflow: hidden;
+}
+
+.card-body {
+    padding: 12px 8px;
+}
+
+.pet-name {
+    font-family: "Fredoka One", cursive;
+    font-size: 22px;
+    color: #1a1208;
+    margin-bottom: 0;
+}
+
+.pet-age {
+    font-size: 14px;
+    color: #7a6b58;
+    background: #f7f3ee;
+    padding: 4px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.pet-status-badge {
+    border: 1px solid orange;
+    padding: 6px 15px;
+    border-radius: 24px;
+    background: ghostwhite;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 14px;
+}
+
+.pet-info {
+    gap: 8px;
+}
+
+.pet-info p + p::before {
+    content: "·";
+    margin-right: 8px;
+    font-weight: 700;
+}
+
+.pet-traits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 16px;
+}
+
+.trait-pill {
+    font-size: 14px;
+    font-weight: 700;
+    background: #fff0e8;
+    color: #993c1d;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.pet-actions {
+    display: flex;
+    gap: 8px;
+    border-top: 1px solid #ede8df;
+    padding-top: 14px;
+}
+
+.btn-edit {
+    flex: 1;
+    background: #f7f3ee;
+    color: #7a6b58;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    transition: background 0.2s;
+}
+.btn-edit:hover {
+    background:   #7A6B58;
+    color: #fff;
+}
+
+.btn-delete {
+    flex: 1;
+    background: #fef2f2;
+    color: #991b1b;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: none;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.btn-delete:hover {
+    background: #ffd0bd;
+    color: #2a2820;
+}
+.btn-view {
+    flex: 2;
+    background: #c4622d;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    transition: background 0.2s;
+}
+
+/* TABLE VIEW  */
+.tab-content {
+    padding-top: 4px;
+}
+
+.pets-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pets-table thead tr {
+    border-bottom: 2px solid #ede8df;
+}
+
+.pets-table thead th {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1.6;
+    text-transform: uppercase;
+    color: #7a6b58;
+    padding: 0 16px 14px;
+}
+
+.pets-table thead th:first-child {
+    padding-left: 0;
+}
+
+.pets-table tbody tr {
+    border-bottom: 1px solid #ede8df;
+}
+
+.pets-table tbody tr:hover {
+    background: #f7f3ee;
+}
+
+.pets-table tbody td {
+    padding: 14px 16px;
+    vertical-align: middle;
+    font-size: 14px;
+    color: #1a1208;
+}
+
+.pets-table tbody td:first-child {
+    padding-left: 0;
+}
+
+.tbl-pet-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tbl-thumb {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    flex-shrink: 0; /* keeps its original size  */
+    object-fit: cover;
+}
+
+.tbl-name {
+    font-family: "Fredoka One", cursive;
+    font-size: 17px;
+    color: #1a1208;
+}
+.tbl-info {
+    font-size: 13px;
+    color: #aaa;
+    margin-top: 2px;
+}
+
+.tbl-traits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+
+.tbl-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    min-width:  160px;
+}
+
+.tbl-btn-edit {
+    background: #f7f3ee;
+    color: #7a6b58;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: none;
+
+    /* prevents text from wrapping to the next line no matter the container gets narrow  */
+    white-space: nowrap;
+}
+
+.tbl-btn-edit:hover {
+    background: #ede8df;
+}
+.tbl-btn-delete {
+    background: #fef2f2;
+    color: #991b1b;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: none;
+    white-space: nowrap;
+    text-decoration:  none;
+}
+
+.tbl-btn-delete:hover {
+    background: #fee2e2;
+}
+.tbl-btn-view {
+    background: #c4622d;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: none;
+    white-space: nowrap;
+}
+
+.tbl-btn-view:hover {
+    background: #9e4a1f;
+}
+
+/*SPECIES SECTION */
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 48px;
+
+}
+
+.species-card {
+    border: 1px solid #ede8df;
+    overflow: hidden;
+    height: 260px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.species-card:hover img{
+    transform: scale(1.06);
+}
+
+.species-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.species-card-overlay{
+    position: absolute;
+    inset: 0;     /*shorthand property for 4 sides of a positioned element to 0 (top: 0, right:0, bottom:0, left:0) */
+    background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 55%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;;
+    padding: 20px;
+}
+
+.species-name {
+    font-family: "Fredoka One", cursive;
+    font-size: 24px;
+    color: #F7F3EE;
+}
+
+.species-count {
+    font-size: 16px;
+    color: rgba(255,255,255,.7);
+    font-weight: 600;
+}
+
+/*HOW-IT-WORKS SECTION */
+.how-it-works {
+    background: #f6f3ee;
+    padding: 80px 0;
+}
+
+.how-it-works .section-sub {
+    max-width: 700px;
+}
+
+.how-step {
+    border: 1px solid #ede8df;
+    background: #fff;
+    padding: 35px;
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.how-step::before {
+    content: attr(data-num); /*injects data num text into pseudo element */
+    position: absolute;
+    top: 5px;
+    right: 16px;
+    font-family: "Fredoka One", cursive;
+    font-size: 72px;
+    color: #ede8df;
+    line-height: 1;
+
+}
+
+.how-step-icon {
+    background: #fcf0e9;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.step-title {
+    font-family: "Fredoka One", cursive;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 24px 0;
+}
+
+.step-desc {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ── CTA SECTION ── */
+.cta {
+    background: #191209;
+    padding: 88px 0;
+}
+
+.cta .section-title {
+    font-size: 42px;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 14px;
+}
+
+.cta .section-title span {
+    color: var(--brand);
+}
+
+.cta .section-sub {
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.7;
+    max-width: 100%;
+}
+
+/* ── CTA FORM ── */
+.cta-form {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 32px;
+}
+
+.cta-form-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* ── FORM ROWS ── */
+.cta-form .form-row {
+    margin-bottom: 14px;
+}
+
+.cta-form .form-row label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* ── INPUTS AND SELECTS ── */
+.cta-form .form-control,
+.cta-form .form-select {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 11px 16px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    transition: border-color 0.2s;
+}
+
+.cta-form .form-control:focus,
+.cta-form .form-select:focus {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--brand);
+    color: #fff;
+    box-shadow: none;
+    outline: none;
+}
+
+.cta-form .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* ── SELECT DROPDOWN ── */
+.cta-form .form-select option {
+    background: #2a1f10;
+    color: #fff;
+}
+
+/* ── RADIO BUTTONS ── */
+.cta-form .form-check-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.cta-form .form-check-input:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+/* ── CHECKBOXES ── */
+.cta-form .form-check-input[type="checkbox"]:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+/* ── TEXTAREA ── */
+.cta-form textarea.form-control {
+     /*allows the user to  manually resize the textarea*/
+    resize: vertical;
+    min-height: 88px;
+}
+
+/* ── SUBMIT BUTTON ── */
+.cta-form .btn-brand {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 14px;
+}
+
+
+/* ── ADD PET MODAL ── */
+.add-pet-modal {
+    background: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+}
+
+.add-pet-modal .modal-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 20px 28px;
+}
+
+.add-pet-modal .modal-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 22px;
+    color: #fff;
+}
+
+.add-pet-modal .modal-body {
+    padding: 24px 28px;
+}
+
+.add-pet-modal .modal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 16px 28px;
+}
+
+/* ── MODAL FORM LABELS ── */
+.add-pet-modal .form-row label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* ── MODAL INPUTS AND SELECTS ── */
+.add-pet-modal .form-control,
+.add-pet-modal .form-select {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 11px 16px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    transition: border-color 0.2s;
+}
+
+.add-pet-modal .form-control:focus,
+.add-pet-modal .form-select:focus {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--brand);
+    color: #fff;
+    box-shadow: none;
+}
+
+.add-pet-modal .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* ── MODAL SELECT OPTIONS ── */
+.add-pet-modal .form-select option {
+    background: #2a1f10;
+    color: #fff;
+}
+
+/* ── MODAL RADIO AND CHECKBOX LABELS ── */
+.add-pet-modal .form-check-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ── MODAL RADIO AND CHECKBOX INPUTS ── */
+.add-pet-modal .form-check-input:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+/* ── MODAL TEXTAREA ── */
+.add-pet-modal textarea.form-control {
+    resize: vertical;
+    min-height: 88px;
+}
+
+/* ── MODAL CANCEL BUTTON ── */
+.add-pet-modal .modal-footer .btn-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.add-pet-modal .modal-footer .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .species-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*FORM ADD-PET */
+
+/* ─── ADD PET FORM ─── */
+.form-create {
+    padding: 60px 0;
+    background:  var(--faint);
+}
+
+.form-create .form-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px 48px;
+    max-width: 820px;
+    margin: 0 auto;
+    box-shadow: 0 4px 24px rgba(196, 98, 45, 0.07);
+}
+
+.form-create h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 26px;
+    font-weight: 800;
+    color:  var(--ink);
+    letter-spacing: 0.3px;
+}
+.form-create .text-muted {
+    color: var(--muted) !important;
+    font-size: 14px;
+}
+
+.form-create hr {
+    border-color: var(--border);
+    margin-bottom: 28px;
+}
+
+.form-create .form-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-create .form-control,
+.form-create .form-select {
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    padding: 10px 14px;
+    color: var(--ink);
+    background-color: var(--faint);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-create .form-control::placeholder {
+    color: var(--muted);
+}
+
+.form-create .form-control:focus,
+.form-create .form-select:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.12);
+    background-color: #fff;
+    outline: none;
+}
+
+/* Radio + Checkbox */
+.form-create .form-check-input {
+    border-color: var(--border);
+    width: 17px;
+    height: 17px;
+}
+
+.form-create .form-check-input:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.form-create .form-check-input:focus {
+    box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.12);
+}
+
+.form-create .form-check-label {
+    font-size: 14px;
+    color: var(--ink);
+}
+
+/* Trait checkboxes — pill style */
+.form-create .form-check {
+    background: var(--brand-light);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 6px 14px 6px 36px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.form-create .form-check:has(.form-check-input:checked) {
+    background: rgba(196, 98, 45, 0.12);
+    border-color: var(--brand);
+}
+
+/* Submit button */
+.form-create input[type="submit"] {
+    background: var(--brand);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 32px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.form-create input[type="submit"]:hover {
+    background: var(--brand-dark);
+    transform: translateY(-1px);
+}
+
+.form-create input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Error box */
+.form-create .error-box {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
