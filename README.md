@@ -16,7 +16,7 @@ FEATURES
 ------------------------------------------------------------
 TECH STACK
 ------------------------------------------------------------
-- PHP (procedural)
+- PHP
 - MySQL (phpMyAdmin)
 - HTML / CSS
 - XAMPP (Apache + MySQL)
